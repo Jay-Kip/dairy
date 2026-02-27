@@ -7,7 +7,7 @@ function App() {
   useEffect(() => {
     fetch("http://127.0.0.1:5000/livestock", {
       headers: {
-        Authorization: "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc3MjE3Mzg1NiwianRpIjoiNGQzYjljMGEtYmQyYi00NGRjLTg4MGMtYzViNzliZWUzMDg5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNzcyMTczODU2LCJjc3JmIjoiMmYzYjRmYWMtNTg4Yi00MmZhLTg0MTctMWNjNWE5YmMwZTRkIiwiZXhwIjoxNzcyMjYwMjU2fQ.ghKXz44ZT6t8pPiYeUGUZk1TUh37f1-3ycR1R0Qc6qQ"
+        Authorization: "Bearer $TOKEN"
       }
     })
       .then(res => res.json())
